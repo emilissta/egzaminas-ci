@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: paleisti testa
         run: ./kainos-testas.sh
-        woeking-directory: failai
+        working-directory: failai
   diegimas:
     needs: [bash-testai, kainos-testai]
     runs-on: ubuntu-latest
